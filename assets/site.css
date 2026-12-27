@@ -27,7 +27,8 @@ main { padding-block: 24px 64px; }
 .hero { background: var(--lilac); }
 .hero h1 { margin-top: 22px; }
 .hero .lead { color: inherit; }
-.soon { display: inline-block; margin-top: 26px; padding: 13px 22px; border-radius: 99px; background: var(--ink); color: var(--bg); font-weight: 700; }
+.store { display: inline-block; margin-top: 26px; padding: 13px 22px; border-radius: 99px; background: var(--ink); color: var(--bg); font-weight: 700; text-decoration: none; }
+.store:focus-visible { border-radius: 99px; }
 .feature p { margin-top: 16px; max-width: 30em; }
 .green { background: var(--green); } .blue { background: var(--blue); } .peach { background: var(--peach); } .yellow { background: var(--yellow); }
 .ink { background: #1e1b2b; color: #f4f2f8; }
